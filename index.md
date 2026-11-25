@@ -2,7 +2,7 @@
 
 # **OFFICIAL FAQ FOR GLOOMHAVEN (2025) or SECOND EDITION**
 
-*Last Updated 2026-11-17*
+*Last Updated 2026-11-25*
 
 **READ THIS FIRST:** Preparation is the first step on the path to victory. Your wisdom in coming here before making a post on Reddit or BGG indicates a formidable destiny as a mercenary. 
 **Gain Item 116, Fated Verses** (your party may only gain this by referencing the FAQ once). 
@@ -351,6 +351,12 @@ Examples:
 **Note - Questions about Ward are answered in Section 5.2**
 
 **I have Safeguard, but will receive two curses from an incoming attack. How many does Safeguard block?** Just one. Everything is sequential in Gloomhaven, and the curses are timed one after the other.
+
+**What happens if I have Safeguard and a negative condition, and would get the same negative condition a second time? For example, if I am Poisoned but would get another Poison?** The safeguard would block the incoming condition and would be removed.
+
+**What happens if a target of a condition ability has Safeguard, but is immune to the condition they would receive? For example, a Living Corpse targeted with Poison?** The condition is not applied, and the safeguard is not removed.
+
+**What happens if I have Safeguard and another way of preventing an incoming negative condition? For example, if I have an item that says, "Whenever an enemy would give you Disarm, prevent the condition" and also Safeguard, which happens first?** This is ambiguous, so you decide which effect would prevent the condition first.
 
 **Is it possible to double up on a negative condition when attacking an enemy with Safeguard, such that only one copy is blocked but the other goes through?** Only for Curse; Curse and Bless are the only "stackable" conditions. If you (for example) make an Attack 2 poison, and then Spend your Poison Dagger to add Poison again, the attack still only has one instance of the Poison condition. One Safeguard will still prevent the target from being Poisoned.
 
@@ -1168,6 +1174,7 @@ Note that only major rulings and/or clarifications will be listed here. Typo fix
 - 2026-10-12 - Circles Level 5 card additional clarification.
 - 2026-11-03 - Cragheart clarifications especially around Brutal Momentum (7)
 - 2026-11-18 - Added clarification on door opening. Added additional scenario lockout errata to Scenarios 23 and 27. Rearranged some errata for consistency (sorting by section number for the errata section, and by scenario in the scenario section.)
+- 2026-11-25 - Safeguard clarifications
 
 [![Return to Top](/assets/images/top.png)](https://cephalofairgames.github.io/gloomhaven2e-faq/#top)
 
