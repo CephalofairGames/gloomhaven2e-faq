@@ -2,7 +2,7 @@
 
 # **OFFICIAL FAQ FOR GLOOMHAVEN (2025) or SECOND EDITION**
 
-*Last Updated 2026-11-25*
+*Last Updated 2026-12-11*
 
 **READ THIS FIRST:** Preparation is the first step on the path to victory. Your wisdom in coming here before making a post on Reddit or BGG indicates a formidable destiny as a mercenary. 
 **Gain Item 116, Fated Verses** (your party may only gain this by referencing the FAQ once). 
@@ -147,6 +147,8 @@ Most of these questions were asked by the community. If you have a question that
 **Section 67.2 (Personal Quest 19)** The conclusion section should tell you to open the Angry Face class envelope (to match the Personal Quest card), not the Bolt class envelope.
 
 **Section 93.2, conclusion to City Event 27** <span class="hidden">This should give you Military reputation, not Demonic.</span>
+
+**Lightning Bolts Level 5 Card** <span class="hidden">Vengeful Barrage (top) should read, "The next six times you suffer damage from an ability while an enemy is adjacent to you, after that ability perform: Attack 4." For more explanations on what this means, see the Lightning Bolts <a href="#page_812">Section 8.12</a>.</span>
 
 **Items 129/130** Both Items 129 and 130 are marked as 129. <span class="hidden">Of these, the Helm of the Mountain is correctly numbered as 129; the Mountain Hammer should be item 130.</span>
 
@@ -832,6 +834,8 @@ Generally, scenarios are played in Campaign Mode. Casual Mode is primarily for r
 
 <p><b>Glass Hammer (X, top) - If I have a way to add targets to this attack, do I get more XP?</b> Yes. <i>(note - previous "no" ruling was overturned 9/22/25 to make it consistent with other, similar rulings.)</i></p>
 
+<p><b>Vengeful Barrage (5, top) - Errata</b> The top ability should read, "The next six times you suffer damage from an ability while an enemy is adjacent to you, after that ability perform: Attack 4." This will include monster attacks, or your own abilities that do damage to you, but will not include wound damage or damage from (for example) moving into hazardous terrain. This does not include retaliate damage from enemies, unless the enemy activated a Retaliate ability from its ability card this round.</i></p>
+
 <p><b>Flurry of Axes (6, top) - Can I use range-increasing items on this action?</b> No; this is not a ranged attack, and has no range value.</p>
 
 <p><b>For my Just a Scratch (2-check) perk, does this Attack 2 need to be at melee?</b> No; it can target the attacker, even at range. It is still considered a melee attack.</p>
@@ -1175,6 +1179,7 @@ Note that only major rulings and/or clarifications will be listed here. Typo fix
 - 2026-11-03 - Cragheart clarifications especially around Brutal Momentum (7)
 - 2026-11-18 - Added clarification on door opening. Added additional scenario lockout errata to Scenarios 23 and 27. Rearranged some errata for consistency (sorting by section number for the errata section, and by scenario in the scenario section.)
 - 2026-11-25 - Safeguard clarifications
+- 2026-12-11 - Lightning Bolts 5 card errata/clarification
 
 [![Return to Top](/assets/images/top.png)](https://cephalofairgames.github.io/gloomhaven2e-faq/#top)
 
