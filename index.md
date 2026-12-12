@@ -834,7 +834,7 @@ Generally, scenarios are played in Campaign Mode. Casual Mode is primarily for r
 
 <p><b>Glass Hammer (X, top) - If I have a way to add targets to this attack, do I get more XP?</b> Yes. <i>(note - previous "no" ruling was overturned 9/22/25 to make it consistent with other, similar rulings.)</i></p>
 
-<p><b>Vengeful Barrage (5, top) - Errata</b> The top ability should read, "The next six times you suffer damage from an ability while an enemy is adjacent to you, after that ability perform: Attack 4." This will include monster attacks, or your own abilities that do damage to you, but will not include wound damage or damage from (for example) moving into hazardous terrain. This does not include retaliate damage from enemies, unless the enemy activated a Retaliate ability from its ability card this round.</i></p>
+<p><b>Vengeful Barrage (5, top) - Errata</b> The top ability should read, "The next six times you suffer damage from an ability while an enemy is adjacent to you, after that ability perform: Attack 4." This will include monster attacks, or your own abilities that do damage to you, but will not include wound damage or damage from (for example) moving into hazardous terrain. This does not include retaliate damage from enemies, unless the enemy activated a Retaliate ability from its ability card this round.</p>
 
 <p><b>Flurry of Axes (6, top) - Can I use range-increasing items on this action?</b> No; this is not a ranged attack, and has no range value.</p>
 
