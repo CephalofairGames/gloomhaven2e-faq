@@ -991,6 +991,8 @@ Generally, scenarios are played in Campaign Mode. Casual Mode is primarily for r
 
 <p><b>Do I need line of sight to the summon I'm swapping with for my Disperse and Coalesce perk?</b> Yes; any time you're teleporting another figure, it follows the rules for forced movement, and is therefore targeted. As an additional note, you cannot swap with a flying summon that's occupying an obstacle hex you could not, yourself, occupy - teleporting requires valid destination hexes.</p>
 
+<p><b>Do item summons count for my "+1 for each Loss Persistent in my Active Area perk?</b> No; 'card' is shorthand for 'ability card' and does not include items.</p>
+
 <p><b>Do abilities from items count for my first Mastery?</b> No, it has to be from your ability cards.</p>
 
 <p><b>Can I just start with my second Mastery already checked?</b> It's up to you - but do you <i>really</i> think you deserve it?</p>
@@ -1180,7 +1182,7 @@ Note that only major rulings and/or clarifications will be listed here. Typo fix
 - 2026-11-18 - Added clarification on door opening. Added additional scenario lockout errata to Scenarios 23 and 27. Rearranged some errata for consistency (sorting by section number for the errata section, and by scenario in the scenario section.)
 - 2026-11-25 - Safeguard clarifications
 - 2026-12-11 - Lightning Bolts 5 card errata/clarification
-- 2026-12-14 - Overturned Brute Force (Bruiser 9) ruling.
+- 2026-12-14 - Overturned Brute Force (Bruiser 9) ruling. Crossed Swords perk ruling.
 
 [![Return to Top](/assets/images/top.png)](https://cephalofairgames.github.io/gloomhaven2e-faq/#top)
 
