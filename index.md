@@ -2,7 +2,7 @@
 
 # **OFFICIAL FAQ FOR GLOOMHAVEN (2025) or SECOND EDITION**
 
-*Last Updated 2026-12-11*
+*Last Updated 2026-12-14*
 
 **READ THIS FIRST:** Preparation is the first step on the path to victory. Your wisdom in coming here before making a post on Reddit or BGG indicates a formidable destiny as a mercenary. 
 **Gain Item 116, Fated Verses** (your party may only gain this by referencing the FAQ once). 
@@ -583,7 +583,7 @@ Generally, scenarios are played in Campaign Mode. Casual Mode is primarily for r
 
 **Immovable Phalanx (6, bot) - Can I use an item like Boots to enhance my Move ability before turning it into an Attack ability?** No. You need to decide to use a Move ability as an Attack ability before performing the ability; you can't improve an ability you never performed. You can, however, use items which improve attacks once you do so.
 
-**Brute Force (9, top) - Is this free move and push before or after my Retaliate?** Both happen before your Retaliate would trigger. Pushing the enemy away would take them out of range of melee-range Retaliate before it triggered.
+**Brute Force (9, top) - Is this free move and push before or after my Retaliate?** Both happen after retaliate. *(Previous ruling of "before" overturned 2026-12-14. This had been based on a Frosthaven item, but created other rules confusion. This is an ability as an added effect, so it happens after the attack is complete, including after any retaliate.)*
 
 **Patch Armor (two-check Loot perk) - What is the icon? It isn't defined in the rulebook.** This is an older "Recover" icon from the original Gloomhaven. This perk allows you to recover either a spent or lost chest slot item.
 
@@ -1180,6 +1180,7 @@ Note that only major rulings and/or clarifications will be listed here. Typo fix
 - 2026-11-18 - Added clarification on door opening. Added additional scenario lockout errata to Scenarios 23 and 27. Rearranged some errata for consistency (sorting by section number for the errata section, and by scenario in the scenario section.)
 - 2026-11-25 - Safeguard clarifications
 - 2026-12-11 - Lightning Bolts 5 card errata/clarification
+- 2026-12-14 - Overturned Brute Force (Bruiser 9) ruling.
 
 [![Return to Top](/assets/images/top.png)](https://cephalofairgames.github.io/gloomhaven2e-faq/#top)
 
